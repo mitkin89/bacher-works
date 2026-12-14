@@ -2,7 +2,7 @@
  "dataset": "Wilhelm Bacher – Transkriptionen aus Safran",
  "version": "1.0.0",
  "date": "2026-12-14",
- "safranCommit": "f18f486b522dfd6ae335277e81b5b97086d824c9",
+ "safranCommit": "9925e204fd3153766775994f8a90207f5851c61e",
  "inputs": {
   "bundled/manifest.json": "68b87a2788298716182c5ee4da0cee1086ac282f2e9047f6fd71c26a080fd9ba",
   "bundled/own/Agada der Tannaiten/de/Wilhelm Bacher, Die Agada der Tannaiten, Bände I–II (Straßburg 1903 und 1890) – Transkription mit Claude.json": "665d25e25642660034e155ed6c4e2dab96ffa0d727ea31ba4fd1d40566060f21",
