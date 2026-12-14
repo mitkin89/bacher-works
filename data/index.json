@@ -1,0 +1,164 @@
+{
+ "version": "1.0.0",
+ "works": [
+  {
+   "id": "agada-der-tannaiten",
+   "title": "Agada der Tannaiten",
+   "heTitle": "אגדת התנאים",
+   "versionTitle": "Wilhelm Bacher, Die Agada der Tannaiten, Bände I–II (Straßburg 1903 und 1890) – Transkription mit Claude",
+   "source": "eigener Text (Digitalisate archive.org: dieagadadertanna0000bach, dieagadadertanna0002bach_z3f7)",
+   "license": "Public Domain",
+   "sections": 139,
+   "passages": 1837,
+   "footnotes": 4976,
+   "inlineReferences": 7039,
+   "citationRows": 10966,
+   "files": {
+    "json": "data/texts/agada-der-tannaiten.json",
+    "text": "data/texts/agada-der-tannaiten.txt",
+    "citations": "data/citations/agada-der-tannaiten.tsv"
+   }
+  },
+  {
+   "id": "agada-der-palaestinensischen-amoraeer",
+   "title": "Agada der palästinensischen Amoräer",
+   "heTitle": "אגדת אמוראי ארץ ישראל",
+   "versionTitle": "Wilhelm Bacher, Die Agada der palästinensischen Amoräer, Bände I–III (Straßburg 1892–1899) – Transkription mit Claude",
+   "source": "eigener Text (Digitalisate archive.org: dieagadaderpal01bach, 11838573bsb, 11838574bsb)",
+   "license": "Public Domain",
+   "sections": 63,
+   "passages": 4267,
+   "footnotes": 11115,
+   "inlineReferences": 19807,
+   "citationRows": 24663,
+   "files": {
+    "json": "data/texts/agada-der-palaestinensischen-amoraeer.json",
+    "text": "data/texts/agada-der-palaestinensischen-amoraeer.txt",
+    "citations": "data/citations/agada-der-palaestinensischen-amoraeer.tsv"
+   }
+  },
+  {
+   "id": "agada-der-babylonischen-amoraeer",
+   "title": "Agada der babylonischen Amoräer",
+   "heTitle": "אגדת אמוראי בבל",
+   "versionTitle": "Wilhelm Bacher, Die Agada der babylonischen Amoräer (Straßburg 1878, mit den Ergänzungen von 1913) – Transkription mit Claude",
+   "source": "eigener Text (Digitalisate archive.org: dieagadaderbabyl00bach, ergnzungenundb00bach)",
+   "license": "Public Domain",
+   "sections": 13,
+   "passages": 342,
+   "footnotes": 846,
+   "inlineReferences": 240,
+   "citationRows": 3121,
+   "files": {
+    "json": "data/texts/agada-der-babylonischen-amoraeer.json",
+    "text": "data/texts/agada-der-babylonischen-amoraeer.txt",
+    "citations": "data/citations/agada-der-babylonischen-amoraeer.tsv"
+   }
+  },
+  {
+   "id": "agada-der-gelehrten",
+   "title": "Agada der Gelehrten",
+   "heTitle": "רבנן",
+   "versionTitle": "Wilhelm Bacher, Rabbanan. Die Gelehrten der Tradition – Die Agada der Gelehrten (Straßburg 1914) – Transkription mit Claude",
+   "source": "eigener Text (Digitalisat archive.org: rabbanandiegeleh00bachuoft)",
+   "license": "Public Domain",
+   "sections": 6,
+   "passages": 528,
+   "footnotes": 602,
+   "inlineReferences": 69,
+   "citationRows": 1181,
+   "files": {
+    "json": "data/texts/agada-der-gelehrten.json",
+    "text": "data/texts/agada-der-gelehrten.txt",
+    "citations": "data/citations/agada-der-gelehrten.tsv"
+   }
+  },
+  {
+   "id": "bibelstellenregister",
+   "title": "Agada der Tannaiten und Amoräer, Bibelstellenregister",
+   "heTitle": "מפתח הפסוקים לאגדות התנאים והאמוראים",
+   "versionTitle": "Wilhelm Bacher, Die Agada der Tannaiten und Amoräer. Bibelstellenregister (Straßburg 1902) – Transkription mit Claude",
+   "source": "eigener Text (Digitalisat archive.org: dieagadadertanna00bach)",
+   "license": "Public Domain",
+   "sections": 41,
+   "passages": 7011,
+   "footnotes": 0,
+   "inlineReferences": 21037,
+   "citationRows": 0,
+   "files": {
+    "json": "data/texts/bibelstellenregister.json",
+    "text": "data/texts/bibelstellenregister.txt"
+   }
+  },
+  {
+   "id": "exegetische-terminologie",
+   "title": "Exegetische Terminologie der jüdischen Traditionsliteratur",
+   "heTitle": "ערכי מדרש",
+   "versionTitle": "Wilhelm Bacher, Die exegetische Terminologie der jüdischen Traditionsliteratur, Teile I–II (Leipzig 1899 und 1905) – Transkription mit Claude",
+   "source": "eigener Text (Digitalisate archive.org: dieltestetermino00bach, dieexegetischete0000bach_d7k2)",
+   "license": "Public Domain",
+   "sections": 48,
+   "passages": 1683,
+   "footnotes": 1747,
+   "inlineReferences": 3183,
+   "citationRows": 10107,
+   "files": {
+    "json": "data/texts/exegetische-terminologie.json",
+    "text": "data/texts/exegetische-terminologie.txt",
+    "citations": "data/citations/exegetische-terminologie.tsv"
+   }
+  },
+  {
+   "id": "tradition-und-tradenten",
+   "title": "Tradition und Tradenten",
+   "heTitle": "",
+   "versionTitle": "Wilhelm Bacher, Tradition und Tradenten in den Schulen Palästinas und Babyloniens (Leipzig 1914) – Transkription mit Claude",
+   "source": "eigener Text (Digitalisat archive.org: traditionundtrad00bach)",
+   "license": "Public Domain",
+   "sections": 51,
+   "passages": 7671,
+   "footnotes": 6820,
+   "inlineReferences": 16301,
+   "citationRows": 9343,
+   "files": {
+    "json": "data/texts/tradition-und-tradenten.json",
+    "text": "data/texts/tradition-und-tradenten.txt",
+    "citations": "data/citations/tradition-und-tradenten.tsv"
+   }
+  },
+  {
+   "id": "register-zu-den-agada-werken",
+   "title": "Register zu Bachers Agada-Werken",
+   "heTitle": "מפתחות לספרי האגדה של באכר",
+   "versionTitle": "Register zu Wilhelm Bachers Agada-Werken – für Safran zusammengestellt aus Bachers Gliederungen und Guttmanns Namenregister",
+   "source": "eigene Zusammenstellung (Safran) aus W. Bachers Agada-Werken und M. Guttmanns Register zu „Tradition und Tradenten“ (1914)",
+   "license": "Public Domain",
+   "sections": 17,
+   "passages": 1774,
+   "footnotes": 0,
+   "inlineReferences": 2143,
+   "citationRows": 0,
+   "files": {
+    "json": "data/texts/register-zu-den-agada-werken.json",
+    "text": "data/texts/register-zu-den-agada-werken.txt"
+   }
+  },
+  {
+   "id": "rabbis",
+   "title": "Gelehrte → Bachers Kapitel",
+   "people": 444,
+   "files": {
+    "json": "data/rabbis.json",
+    "tsv": "data/rabbis.tsv"
+   }
+  },
+  {
+   "id": "terminology-dictionary",
+   "title": "Bacher, Die exegetische Terminologie der jüdischen Traditionsliteratur (Teil I–II)",
+   "entries": 753,
+   "files": {
+    "json": "data/terminology-dictionary.json"
+   }
+  }
+ ]
+}

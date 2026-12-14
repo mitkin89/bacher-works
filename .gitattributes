@@ -1,0 +1,3 @@
+*.json linguist-generated=true
+*.tsv linguist-generated=true
+*.jpg binary

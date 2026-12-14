@@ -1,0 +1,6262 @@
+{
+ "note": "Gelehrte nach Guttmanns Namenregister zu Bachers Agada-Werken, mit Bachers Kapitel(n); work = Werktitel wie in data/index.json, ref = Abschnitt:Absatz in dessen data/texts/<id>.json.",
+ "people": [
+  {
+   "id": 0,
+   "name": "Abahu",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "25:1",
+     "volume": "Ag. d. pal. Am. II"
+    }
+   ],
+   "hebrew": [
+    "רבי אבהו"
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Abaji",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "8:12",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": [
+    "אביי"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Abba",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:2",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אבא"
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Abba aus Akko",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:12",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 4,
+   "name": "Abba b. Abba, Karna, Schela, Mar Ukba, Samuel",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "5:2",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 5,
+   "name": "Abba b. Abina",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:14",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אבא בר אבונא"
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Abba b. Acha",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:16",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 7,
+   "name": "Abba b. Aibo",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:2",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אבא בר אייבו"
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Abba b. Bizna",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:4",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אבא בר ביזנא"
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Abba b. Chija b. Abba",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:6",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 10,
+   "name": "Abba b. Eljaschib",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:8",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 11,
+   "name": "Abba b. Ephron",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:2",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 12,
+   "name": "Abba b. Jirmeja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:18",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 13,
+   "name": "Abba b. Judan",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:10",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אבא בר יודן"
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Abba b. Kahana",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "31:1",
+     "volume": "Ag. d. pal. Am. II"
+    }
+   ],
+   "hebrew": [
+    "רבי אבא בר כהנא"
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Abba b. Memel",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:21",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אבא בר ממל"
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Abba b. Pappai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:12",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אבא בר פפאי"
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Abba b. Samuel",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:23",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 18,
+   "name": "Abba b. Schela",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "10:12",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 19,
+   "name": "Abba b. Ulla",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "10:10",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 20,
+   "name": "Abba b. Zabdai (od. Zabda)",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:25",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 21,
+   "name": "Abba b. Zemina (od. Zebina)",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:14",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אבא בר זמינא"
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Abba b. Zutra",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:27",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אבא בר זוטרא"
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Abba Benjamin",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "113:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 24,
+   "name": "Abba Doresch",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "114:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 25,
+   "name": "Abba Jose aus Machôz",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "115:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 26,
+   "name": "Abba Jose b. Dosithai",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "82:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "אבא יוסי בן דוסתאי"
+   ]
+  },
+  {
+   "id": 27,
+   "name": "Abba Kohen aus Bardala",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "116:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 28,
+   "name": "Abba Saul",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "72:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 29,
+   "name": "Abba Serungaja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:4",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 30,
+   "name": "Abba Simmuka",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:29",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 31,
+   "name": "Abdimi aus Chaifa",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:31",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אבדימי איש חיפא"
+   ]
+  },
+  {
+   "id": 32,
+   "name": "Abdimi aus Sepphoris",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:16",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אבודימי דציפורי"
+   ]
+  },
+  {
+   "id": 33,
+   "name": "Abdimi b. Chama b. Chasa",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:6",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 34,
+   "name": "Abdimi b. Jizchak",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:8",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 35,
+   "name": "Abdimi b. Nechunja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:10",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 36,
+   "name": "Abin",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "52:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 37,
+   "name": "Abin b. Chisdai,",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:33",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 38,
+   "name": "Abin b. Jehuda",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:12",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 39,
+   "name": "Abina (Abuna)",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:35",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אבינא"
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Abschalom der Alte",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "117:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 41,
+   "name": "Abun (Abin) b. Chija",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:18",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 42,
+   "name": "Abun (Abin) b. Kahana",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:20",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אבון בר כהנא"
+   ]
+  },
+  {
+   "id": 43,
+   "name": "Acha",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "118:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 44,
+   "name": "Acha",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "44:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 45,
+   "name": "Acha b. Adda",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:22",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 46,
+   "name": "Acha b. Chanina",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:37",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אחא בר חנינא"
+   ]
+  },
+  {
+   "id": 47,
+   "name": "Acha b. Eljaschib",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:24",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 48,
+   "name": "Acha b. Jakob",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "10:7",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": [
+    "רב אחא",
+    "רב אחא בר יעקב"
+   ]
+  },
+  {
+   "id": 49,
+   "name": "Acha b. Jizchak",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:26",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אחא בר יצחק"
+   ]
+  },
+  {
+   "id": 50,
+   "name": "Acha b. Papa",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:44",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אחא בר פפא"
+   ]
+  },
+  {
+   "id": 51,
+   "name": "Acha b. Ulla",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:28",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 52,
+   "name": "Achai b. Josia",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "86:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 53,
+   "name": "Adda b. Chunia",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:30",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אדא"
+   ]
+  },
+  {
+   "id": 54,
+   "name": "Ahaba (Achawa, Acha) b. Zeïra",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:32",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 55,
+   "name": "Aibo",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "40:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אייבו"
+   ]
+  },
+  {
+   "id": 56,
+   "name": "Aibo b. Nagri",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:37",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אייבו בר נגרי"
+   ]
+  },
+  {
+   "id": 57,
+   "name": "Akiba b. Joseph",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "23:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי עקיבא"
+   ]
+  },
+  {
+   "id": 58,
+   "name": "Alexander",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "10:1",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": [
+    "רבי אלכסנדרי"
+   ]
+  },
+  {
+   "id": 59,
+   "name": "Ammi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "26:1",
+     "volume": "Ag. d. pal. Am. II"
+    },
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "26:10",
+     "volume": "Ag. d. pal. Am. II"
+    }
+   ],
+   "hebrew": [
+    "רבי אמי"
+   ]
+  },
+  {
+   "id": 60,
+   "name": "Anani b. Sason",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:46",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי ענני בר ששון"
+   ]
+  },
+  {
+   "id": 61,
+   "name": "Antigonos",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "119:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי אנטיגונוס"
+   ]
+  },
+  {
+   "id": 62,
+   "name": "Aristai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:39",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 63,
+   "name": "Aschi",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "11:1",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": [
+    "רב אשי"
+   ]
+  },
+  {
+   "id": 64,
+   "name": "Assi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "26:1",
+     "volume": "Ag. d. pal. Am. II"
+    },
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "26:22",
+     "volume": "Ag. d. pal. Am. II"
+    }
+   ],
+   "hebrew": [
+    "רבי אסי"
+   ]
+  },
+  {
+   "id": 65,
+   "name": "Azarja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "55:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי עזריה"
+   ]
+  },
+  {
+   "id": 66,
+   "name": "Bar Chittaja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:41",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 67,
+   "name": "Bar Kappara",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "106:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "בר קפרא"
+   ]
+  },
+  {
+   "id": 68,
+   "name": "Bar Nezira",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:48",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 69,
+   "name": "Ben Paturi",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "12:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "בן פטורי"
+   ]
+  },
+  {
+   "id": 70,
+   "name": "Benaja (oder Bannaja, Bannaa)",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "110:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי בניה"
+   ]
+  },
+  {
+   "id": 71,
+   "name": "Benjamin b. Jepheth",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:50",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי בנימין בר יפת"
+   ]
+  },
+  {
+   "id": 72,
+   "name": "Benjamin b. Levi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:43",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי בנימין בר לוי"
+   ]
+  },
+  {
+   "id": 73,
+   "name": "Berechja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "51:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי ברכיה"
+   ]
+  },
+  {
+   "id": 74,
+   "name": "Bezalel",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:48",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי בצלאל"
+   ]
+  },
+  {
+   "id": 75,
+   "name": "Bibi (Bebai)",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:50",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 76,
+   "name": "Bisna",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:53",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי ביסנא"
+   ]
+  },
+  {
+   "id": 77,
+   "name": "Chaggai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:55",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חגי"
+   ]
+  },
+  {
+   "id": 78,
+   "name": "Chaggai b. Eleazar",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:14",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 79,
+   "name": "Chalaftha aus Kefar Chananja",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "120:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 80,
+   "name": "Chalaftha b. Kahana",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:16",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 81,
+   "name": "Chalfon",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:18",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 82,
+   "name": "Chama b. Chanina",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "14:1",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": [
+    "רבי חמא בר חנינא"
+   ]
+  },
+  {
+   "id": 83,
+   "name": "Chama b. Hoschaja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:52",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 84,
+   "name": "Chama b. Ukba",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:54",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חמא בר עוקבא"
+   ]
+  },
+  {
+   "id": 85,
+   "name": "Chananja (Chanina) aus Sepphoris",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:58",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 86,
+   "name": "Chananja aus Tibeim",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "121:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 87,
+   "name": "Chananja b. Akabja",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "74:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי חנניה בן עקביה"
+   ]
+  },
+  {
+   "id": 88,
+   "name": "Chananja b. Akaschja",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "77:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 89,
+   "name": "Chananja b. Chakhinai",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "42:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי חנניה בן חכינאי"
+   ]
+  },
+  {
+   "id": 90,
+   "name": "Chananja b. Jehuda",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "44:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "חנניה בן יהודה"
+   ]
+  },
+  {
+   "id": 91,
+   "name": "Chananja, der Genosse der Gelehrten",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:56",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חנינא חברון דרבנין"
+   ]
+  },
+  {
+   "id": 92,
+   "name": "Chananja, der Neffe Josua's",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "33:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 93,
+   "name": "Chanin",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "42:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חנין"
+   ]
+  },
+  {
+   "id": 94,
+   "name": "Chanin (Chanan) aus Sepphoris",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:60",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חנין דציפורי"
+   ]
+  },
+  {
+   "id": 95,
+   "name": "Chanin b. Levi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:20",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 96,
+   "name": "Chanina (Chananja) b. Gamliel",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "43:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי חנינא בן גמליאל"
+   ]
+  },
+  {
+   "id": 97,
+   "name": "Chanina b. Abahu",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:65",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חנינא בן אבהו"
+   ]
+  },
+  {
+   "id": 98,
+   "name": "Chanina b. Acha",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:69",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 99,
+   "name": "Chanina b. Agil",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:59",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חנינה בר עגול"
+   ]
+  },
+  {
+   "id": 100,
+   "name": "Chanina b. Antigonos",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "30:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי חנינא בן אנטיגונוס"
+   ]
+  },
+  {
+   "id": 101,
+   "name": "Chanina b. Chama",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "2:1",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": [
+    "רבי חנינא בן חמא"
+   ]
+  },
+  {
+   "id": 102,
+   "name": "Chanina b. Idi",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "122:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 103,
+   "name": "Chanina b. Idi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:61",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חנינא בר אידי"
+   ]
+  },
+  {
+   "id": 104,
+   "name": "Chanina b. Jizchak",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:72",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 105,
+   "name": "Chanina b. Papa",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "32:1",
+     "volume": "Ag. d. pal. Am. II"
+    }
+   ],
+   "hebrew": [
+    "רבי חנינא בר פפא"
+   ]
+  },
+  {
+   "id": 106,
+   "name": "Chanina b. Pazzi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:67",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חנינא בר פזי"
+   ]
+  },
+  {
+   "id": 107,
+   "name": "Chanina b. Teradjon",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "35:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 108,
+   "name": "Chanina der Schulmeister",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:71",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 109,
+   "name": "Chanina, der Vater Acha b. Chanina’s",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:73",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 110,
+   "name": "Chanina, der Vorsteher der Priesterschaft",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "9:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי חנינא סגן הכהנים"
+   ]
+  },
+  {
+   "id": 111,
+   "name": "Chelbo",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "39:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חלבו"
+   ]
+  },
+  {
+   "id": 112,
+   "name": "Chidka",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "49:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי חידקא"
+   ]
+  },
+  {
+   "id": 113,
+   "name": "Chija",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "107:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי חייא רבה"
+   ]
+  },
+  {
+   "id": 114,
+   "name": "Chija aus Kefar Techumin",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:75",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חייא דכפר תחומין"
+   ]
+  },
+  {
+   "id": 115,
+   "name": "Chija b. Abba",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "27:1",
+     "volume": "Ag. d. pal. Am. II"
+    }
+   ],
+   "hebrew": [
+    "רבי חייא בר אבא"
+   ]
+  },
+  {
+   "id": 116,
+   "name": "Chija b. Adda aus Jope",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:80",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חייא בר אדא דמן יפו"
+   ]
+  },
+  {
+   "id": 117,
+   "name": "Chija b. Gamda",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:77",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חייא בר גמדא"
+   ]
+  },
+  {
+   "id": 118,
+   "name": "Chija b. Jannai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:22",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 119,
+   "name": "Chija b. Joseph",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:79",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 120,
+   "name": "Chija b. Luliani",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:82",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חייא בר לוליאני"
+   ]
+  },
+  {
+   "id": 121,
+   "name": "Chija b. Nechemja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:84",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חייא בר נחמיה"
+   ]
+  },
+  {
+   "id": 122,
+   "name": "Chija b. Zabda",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:24",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 123,
+   "name": "Chilfai (Ilfa)",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:81",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 124,
+   "name": "Chilfai b. Karuja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:83",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 125,
+   "name": "Chilkija",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:86",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חלקיה"
+   ]
+  },
+  {
+   "id": 126,
+   "name": "Chisda",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "6:16",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": [
+    "רב חסדא"
+   ]
+  },
+  {
+   "id": 127,
+   "name": "Chizkija",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:88",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי חזקיה"
+   ]
+  },
+  {
+   "id": 128,
+   "name": "Chizkija der Meturgeman",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:26",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 129,
+   "name": "Daniel der Schneider",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:28",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 130,
+   "name": "Derosai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:90",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 131,
+   "name": "Dimi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:92",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי דימי"
+   ]
+  },
+  {
+   "id": 132,
+   "name": "Dosa",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "83:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 133,
+   "name": "Dosa",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:95",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 134,
+   "name": "Dosa b. Tebeth",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:97",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי דוסא בן טבת"
+   ]
+  },
+  {
+   "id": 135,
+   "name": "Dosithai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:99",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי דוסתאי"
+   ]
+  },
+  {
+   "id": 136,
+   "name": "Dosithai aus Biri",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:101",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 137,
+   "name": "Dosithai b. Jannai",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "81:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי דוסתאי בר ינאי"
+   ]
+  },
+  {
+   "id": 138,
+   "name": "Dosithai b. Jehuda",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "84:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי דוסתאי בר יהודה"
+   ]
+  },
+  {
+   "id": 139,
+   "name": "Ebjathar",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:85",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 140,
+   "name": "Eleasa",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:30",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 141,
+   "name": "Eleazar aus Modiim",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "20:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי אלעזר המודעי"
+   ]
+  },
+  {
+   "id": 142,
+   "name": "Eleazar b. Abina",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:103",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 143,
+   "name": "Eleazar b. Achwai",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "123:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 144,
+   "name": "Eleazar b. Arach",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "15:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי אלעזר בן ערך"
+   ]
+  },
+  {
+   "id": 145,
+   "name": "Eleazar b. Azarja",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "21:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי אלעזר בן עזריה"
+   ]
+  },
+  {
+   "id": 146,
+   "name": "Eleazar b. Jakob",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "64:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי אלעזר בן יעקב"
+   ]
+  },
+  {
+   "id": 147,
+   "name": "Eleazar b. Jehuda aus Barthôtha",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "45:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי אלעזר בן יהודה איש ברתותא"
+   ]
+  },
+  {
+   "id": 148,
+   "name": "Eleazar b. Jose",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "93:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 149,
+   "name": "Eleazar b. Menachem",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:105",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אלעזר בן מנחם"
+   ]
+  },
+  {
+   "id": 150,
+   "name": "Eleazar b. Parta",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "37:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי אלעזר בן פרטא"
+   ]
+  },
+  {
+   "id": 151,
+   "name": "Eleazar b. Pedath",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "24:1",
+     "volume": "Ag. d. pal. Am. II"
+    }
+   ],
+   "hebrew": [
+    "רבי אלעזר בן פדת"
+   ]
+  },
+  {
+   "id": 152,
+   "name": "Eleazar b. Philo",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:32",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 153,
+   "name": "Eleazar b. Schammua",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "63:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי אלעזר בן שמוע"
+   ]
+  },
+  {
+   "id": 154,
+   "name": "Eleazar b. Simon",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "91:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי אלעזר בן שמעון"
+   ]
+  },
+  {
+   "id": 155,
+   "name": "Eleazar b. Zadok",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "8:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי אלעזר בן צדוק"
+   ]
+  },
+  {
+   "id": 156,
+   "name": "Eleazar bar Merom (Meron)",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:107",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 157,
+   "name": "Eleazar Chisma",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "28:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי אלעזר חיסמא"
+   ]
+  },
+  {
+   "id": 158,
+   "name": "Eleazar Hakkappar",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "105:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 159,
+   "name": "Eliezer b. Chalaftha",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:34",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 160,
+   "name": "Eliezer b. Hyrkanos",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "17:1",
+     "volume": "Ag. d. Tann. I"
+    },
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "18:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי אליעזר בן הורקנוס"
+   ]
+  },
+  {
+   "id": 161,
+   "name": "Eliezer b. Jakob",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "13:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי אליעזר בן יעקב"
+   ]
+  },
+  {
+   "id": 162,
+   "name": "Eliezer b. Thaddai",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "124:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 163,
+   "name": "Eliezer, der Sohn Jose's des Galiläers",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "65:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 164,
+   "name": "Elischa ben Abuja",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "41:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי אלישע בן אבויה"
+   ]
+  },
+  {
+   "id": 165,
+   "name": "Eljehoenai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:87",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אליהועיני"
+   ]
+  },
+  {
+   "id": 166,
+   "name": "Eyrydemos b. Jose",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "95:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 167,
+   "name": "Gamliel II",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "16:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבן גמליאל דיבנה"
+   ]
+  },
+  {
+   "id": 168,
+   "name": "Gamliel III",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "125:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 169,
+   "name": "Giddel",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:89",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 170,
+   "name": "Hela",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:111",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי הילא"
+   ]
+  },
+  {
+   "id": 171,
+   "name": "Hillel",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "3:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 172,
+   "name": "Hillel b. Berechja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:115",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 173,
+   "name": "Hillel b. Helene",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:36",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 174,
+   "name": "Hillel, Sohn Samuel b. Nachman’s",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:117",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 175,
+   "name": "Hoschaja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "6:1",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": [
+    "רבי הושעיה רבה"
+   ]
+  },
+  {
+   "id": 176,
+   "name": "Hoschaja der Meturgeman",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:93",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 177,
+   "name": "Hoschaja, der Genosse der Gelehrten",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:91",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 178,
+   "name": "Huna",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "6:7",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": [
+    "רב הונא"
+   ]
+  },
+  {
+   "id": 179,
+   "name": "Huna",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "48:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי הונא"
+   ]
+  },
+  {
+   "id": 180,
+   "name": "Huna aus dem Hauran",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:95",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 181,
+   "name": "Huna aus Sepphoris",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:98",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי הונא רבא דציפורי"
+   ]
+  },
+  {
+   "id": 182,
+   "name": "Huna b. Geniba",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:38",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 183,
+   "name": "Huna b. Gorion",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:40",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 184,
+   "name": "Idi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:119",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אידי"
+   ]
+  },
+  {
+   "id": 185,
+   "name": "Ilai (Ilaa, Ela) b. Berechja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:42",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי אילעאי בן ברכיה"
+   ]
+  },
+  {
+   "id": 186,
+   "name": "Ismael b. Elischa",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "22:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 187,
+   "name": "Ismael b. Jose",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "92:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי ישמעאל בן יוסי"
+   ]
+  },
+  {
+   "id": 188,
+   "name": "Ismael, der Sohn Jochanan b. Beroka's",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "73:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 189,
+   "name": "Issi b. Akabja",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "75:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 190,
+   "name": "Issi b. Jehuda",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "76:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 191,
+   "name": "Jaabez",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:101",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יעבץ"
+   ]
+  },
+  {
+   "id": 192,
+   "name": "Jakim (Jakum)",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:123",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 193,
+   "name": "Jakob",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "87:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי יעקב"
+   ]
+  },
+  {
+   "id": 194,
+   "name": "Jakob",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:46",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 195,
+   "name": "Jakob aus Caesarea",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:44",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יעקב דקסרין"
+   ]
+  },
+  {
+   "id": 196,
+   "name": "Jakob aus Kefar Chanan",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:103",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יעקב דכפר חנן"
+   ]
+  },
+  {
+   "id": 197,
+   "name": "Jakob aus Kefar Chittaja",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "126:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 198,
+   "name": "Jakob aus Kefar Nibburaja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:125",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 199,
+   "name": "Jakob b. Abdimi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:127",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 200,
+   "name": "Jakob b. Abina (auch Abin)",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:129",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יעקב בר אבינא"
+   ]
+  },
+  {
+   "id": 201,
+   "name": "Jakob b. Acha",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:131",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יעקב בר אחא"
+   ]
+  },
+  {
+   "id": 202,
+   "name": "Jakob b. Idi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:105",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יעקב בר אידי"
+   ]
+  },
+  {
+   "id": 203,
+   "name": "Jakob b. Taddai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:133",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יעקב בר תדאי"
+   ]
+  },
+  {
+   "id": 204,
+   "name": "Jakob b. Zabdai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:135",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יעקב בר זבדי"
+   ]
+  },
+  {
+   "id": 205,
+   "name": "Jakob, der Tochtersohn Jakobs",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:137",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יעקב בר ברתיה דרבי יעקב"
+   ]
+  },
+  {
+   "id": 206,
+   "name": "Jannai",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "80:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 207,
+   "name": "Jannai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "3:1",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 208,
+   "name": "Jannai b. Ismael",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:107",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי ינאי בר ישמעאל"
+   ]
+  },
+  {
+   "id": 209,
+   "name": "Jannai, der Schwiegervater Ammi’s",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:110",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 210,
+   "name": "Jehuda",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "62:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 211,
+   "name": "Jehuda",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "6:3",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": [
+    "רב יהודה"
+   ]
+  },
+  {
+   "id": 212,
+   "name": "Jehuda b. Ammi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:139",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יהודה בן רבי אמי"
+   ]
+  },
+  {
+   "id": 213,
+   "name": "Jehuda b. Baba",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "38:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי יהודה בן בבא"
+   ]
+  },
+  {
+   "id": 214,
+   "name": "Jehuda b. Bathyra",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "31:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי יהודה בן בתירה"
+   ]
+  },
+  {
+   "id": 215,
+   "name": "Jehuda b. Chabiba",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:112",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 216,
+   "name": "Jehuda b. Chananja",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "127:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 217,
+   "name": "Jehuda b. Gadia (oder Gorion.)",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:114",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 218,
+   "name": "Jehuda b. Ilai",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "61:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי יהודה בן אילעאי"
+   ]
+  },
+  {
+   "id": 219,
+   "name": "Jehuda b. Lakisch",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "103:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי יהודה בן לקיש"
+   ]
+  },
+  {
+   "id": 220,
+   "name": "Jehuda b. Mispartha",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:116",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יהודה בן מספרתא"
+   ]
+  },
+  {
+   "id": 221,
+   "name": "Jehuda b. Nachman (Nachmani)",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:118",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 222,
+   "name": "Jehuda b. Pedaja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:121",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 223,
+   "name": "Jehuda b. Schalom",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "53:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 224,
+   "name": "Jehuda b. Simon",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "45:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 225,
+   "name": "Jehuda b. Tema",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "128:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי יהודה בן תימא"
+   ]
+  },
+  {
+   "id": 226,
+   "name": "Jehuda b. Zebida",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:123",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יהודה בן זבידא"
+   ]
+  },
+  {
+   "id": 227,
+   "name": "Jehuda b. Zebina",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:125",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 228,
+   "name": "Jehuda I., der Patriarch",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "99:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 229,
+   "name": "Jehuda II",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:127",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יודן נשיאה"
+   ]
+  },
+  {
+   "id": 230,
+   "name": "Jirmeja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "43:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי ירמיה"
+   ]
+  },
+  {
+   "id": 231,
+   "name": "Jirmeja b. Abba",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:129",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 232,
+   "name": "Jirmeja b. Eleazar",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:132",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 233,
+   "name": "Jirmeja b. Schalom",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:50",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 234,
+   "name": "Jirmeja b. Schemaja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:48",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 235,
+   "name": "Jissachar aus Kefar Mandi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:52",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 236,
+   "name": "Jizchak",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "89:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 237,
+   "name": "Jizchak",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "28:1",
+     "volume": "Ag. d. pal. Am. II"
+    }
+   ],
+   "hebrew": [
+    "רבי יצחק נפחא"
+   ]
+  },
+  {
+   "id": 238,
+   "name": "Jizchak aus Magdala",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:140",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יצחק מגדלאה"
+   ]
+  },
+  {
+   "id": 239,
+   "name": "Jizchak b. Adda",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:54",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 240,
+   "name": "Jizchak b. Chakula",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:142",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יצחק בן חקולא"
+   ]
+  },
+  {
+   "id": 241,
+   "name": "Jizchak b. Chija",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:141",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יצחק בר חייא"
+   ]
+  },
+  {
+   "id": 242,
+   "name": "Jizchak b. Chilkija",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:56",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 243,
+   "name": "Jizchak b. Eleazar",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:143",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יצחק בן אלעזר"
+   ]
+  },
+  {
+   "id": 244,
+   "name": "Jizchak b. Marion",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:144",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יצחק בר מריון"
+   ]
+  },
+  {
+   "id": 245,
+   "name": "Jizchak b. Parnach",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:58",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 246,
+   "name": "Jizchak b. Redifa",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:147",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 247,
+   "name": "Jizchak b. Simon",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:60",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 248,
+   "name": "Jizchak b. Tablai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:149",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יצחק בן טבלאי"
+   ]
+  },
+  {
+   "id": 249,
+   "name": "Jizchak b. Zeïra",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:151",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יצחק בר זעירא"
+   ]
+  },
+  {
+   "id": 250,
+   "name": "Jizchak der Aeltere",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:146",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 251,
+   "name": "Jizchak der Babylonier",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:62",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 252,
+   "name": "Jochanan",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "11:1",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": [
+    "רבי יוחנן"
+   ]
+  },
+  {
+   "id": 253,
+   "name": "Jochanan aus Anath",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:66",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 254,
+   "name": "Jochanan b. Beroka",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "51:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי יוחנן בן ברוקא"
+   ]
+  },
+  {
+   "id": 255,
+   "name": "Jochanan b. Levi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:64",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 256,
+   "name": "Jochanan b. Marja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:153",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יוחנן בר מריא"
+   ]
+  },
+  {
+   "id": 257,
+   "name": "Jochanan b. Nuri",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "27:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי יוחנן בן נורי"
+   ]
+  },
+  {
+   "id": 258,
+   "name": "Jochanan b. Scheïla (Saul)",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:148",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 259,
+   "name": "Jochanan b. Tortha",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "129:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 260,
+   "name": "Jochanan b. Zakkai",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "5:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבן יוחנן בן זכאי"
+   ]
+  },
+  {
+   "id": 261,
+   "name": "Jochanan der Sandalar",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "71:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי יוחנן הסנדלר"
+   ]
+  },
+  {
+   "id": 262,
+   "name": "Jona",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "46:1",
+     "volume": "Ag. d. pal. Am. III"
+    },
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "46:3",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יונה"
+   ]
+  },
+  {
+   "id": 263,
+   "name": "Jona aus Bozra",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:155",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 264,
+   "name": "Jonathan",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "69:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 265,
+   "name": "Jonathan aus Beth-Gubrin (Eleutheropolis)",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:150",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 266,
+   "name": "Jonathan b. Eleazar",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "5:1",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": [
+    "רבי יונתן בן אלעזר"
+   ]
+  },
+  {
+   "id": 267,
+   "name": "Jose",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "46:1",
+     "volume": "Ag. d. pal. Am. III"
+    },
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "46:9",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 268,
+   "name": "Jose (Issi) aus Caesarea",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:157",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 269,
+   "name": "Jose (Joseph) b. Petros",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:158",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 270,
+   "name": "Jose aus Mallachaja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:159",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יוסי ממלחייא"
+   ]
+  },
+  {
+   "id": 271,
+   "name": "Jose aus Maon",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:152",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 272,
+   "name": "Jose b. Abin (Abun)",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:161",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 273,
+   "name": "Jose b. Aka",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:68",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 274,
+   "name": "Jose b. Assi",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "130:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 275,
+   "name": "Jose b. Chalaftha",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "60:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי יוסי בן חלפתא"
+   ]
+  },
+  {
+   "id": 276,
+   "name": "Jose b. Chanina",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "131:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 277,
+   "name": "Jose b. Chanina",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "13:1",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": [
+    "רבי יוסי בר חנינא"
+   ]
+  },
+  {
+   "id": 278,
+   "name": "Jose b. Eleazar",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "132:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 279,
+   "name": "Jose b. Elischa",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "133:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 280,
+   "name": "Jose b. Jakob",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:165",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 281,
+   "name": "Jose b. Jehuda",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "96:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי יוסי בן יהודה"
+   ]
+  },
+  {
+   "id": 282,
+   "name": "Jose b. Jirmeja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:167",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יוסי בר ירמיה"
+   ]
+  },
+  {
+   "id": 283,
+   "name": "Jose b. Kezartha",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:154",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבו יוסי בן קצרתא"
+   ]
+  },
+  {
+   "id": 284,
+   "name": "Jose b. Kisma",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "36:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי יוסי בן קיסמא"
+   ]
+  },
+  {
+   "id": 285,
+   "name": "Jose b. Nehorai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:156",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יוסי בן נהוראי"
+   ]
+  },
+  {
+   "id": 286,
+   "name": "Jose b. Pazzi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:169",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יוסי בן פזי"
+   ]
+  },
+  {
+   "id": 287,
+   "name": "Jose b. Saul",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:160",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יוסי בן שאול"
+   ]
+  },
+  {
+   "id": 288,
+   "name": "Jose b. Zimra",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "7:1",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 289,
+   "name": "Jose, der Galiläer",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "26:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי יוסי הגלילי"
+   ]
+  },
+  {
+   "id": 290,
+   "name": "Jose, der Sohn der Damascenerin",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "34:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי יוסי בנה של דורמסקית"
+   ]
+  },
+  {
+   "id": 291,
+   "name": "Josef",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "8:5",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 292,
+   "name": "Josia",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "69:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 293,
+   "name": "Josija",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:163",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 294,
+   "name": "Josua aus dem Süden",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:171",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 295,
+   "name": "Josua aus Sichnin",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:173",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יהושע דסכנין"
+   ]
+  },
+  {
+   "id": 296,
+   "name": "Josua b. Abin",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:175",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יהושע בר אבין"
+   ]
+  },
+  {
+   "id": 297,
+   "name": "Josua b. Abiram",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:70",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 298,
+   "name": "Josua b. Chananja",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "18:1",
+     "volume": "Ag. d. Tann. I"
+    },
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "19:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי יהושע בן חנניה"
+   ]
+  },
+  {
+   "id": 299,
+   "name": "Josua b. Karcha",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "66:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי יהושע בן קרחה"
+   ]
+  },
+  {
+   "id": 300,
+   "name": "Josua b. Levi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "9:1",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": [
+    "רבי יהושע בן לוי"
+   ]
+  },
+  {
+   "id": 301,
+   "name": "Josua b. Levi in der Legende",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "9:66",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 302,
+   "name": "Josua b. Nechemja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "49:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יהושע בר נחמיה"
+   ]
+  },
+  {
+   "id": 303,
+   "name": "Judan",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "47:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יודן"
+   ]
+  },
+  {
+   "id": 304,
+   "name": "Judan aus Antandros",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:177",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 305,
+   "name": "Judan aus Gallaja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:171",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יודן מן גלייא"
+   ]
+  },
+  {
+   "id": 306,
+   "name": "Judan b. Chilfai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:72",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 307,
+   "name": "Judan b. Ismael",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:173",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 308,
+   "name": "Judan b. Jose",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:74",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 309,
+   "name": "Judan b. Manasse",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:175",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 310,
+   "name": "Judan b. Pelaja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:179",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 311,
+   "name": "Judan b. Simon",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:177",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יודן בר שמעון"
+   ]
+  },
+  {
+   "id": 312,
+   "name": "Judan, der Vater Mattanja’s",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:181",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 313,
+   "name": "Justai b. Schunem",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:183",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי יוסטאי"
+   ]
+  },
+  {
+   "id": 314,
+   "name": "Jôsê Hakkôhen",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "14:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 315,
+   "name": "Kahana",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:179",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי כהנא"
+   ]
+  },
+  {
+   "id": 316,
+   "name": "Kahana b. Malkija",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:182",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 317,
+   "name": "Kohen",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:185",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי כהן"
+   ]
+  },
+  {
+   "id": 318,
+   "name": "Levi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "29:1",
+     "volume": "Ag. d. pal. Am. II"
+    }
+   ],
+   "hebrew": [
+    "רבי לוי"
+   ]
+  },
+  {
+   "id": 319,
+   "name": "Levi b. Chaitha",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:188",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 320,
+   "name": "Levi b. Chalaftha",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:76",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 321,
+   "name": "Levi b. Parta",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:184",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי לוי בן פרטא"
+   ]
+  },
+  {
+   "id": 322,
+   "name": "Levi b. Sisi",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "109:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "לוי בן סיסי"
+   ]
+  },
+  {
+   "id": 323,
+   "name": "Levi b. Zacharia",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:78",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 324,
+   "name": "Levitas aus Jabne",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "46:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 325,
+   "name": "Mani",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "54:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי מני"
+   ]
+  },
+  {
+   "id": 326,
+   "name": "Mani (Mana) aus Scheab",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:191",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי מני איש שאב"
+   ]
+  },
+  {
+   "id": 327,
+   "name": "Mani b. Pattisch",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:189",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 328,
+   "name": "Mani der Aeltere",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:187",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 329,
+   "name": "Mari b. Jakob",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:191",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 330,
+   "name": "Marinus b. Hoschaja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:193",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי מרינוס"
+   ]
+  },
+  {
+   "id": 331,
+   "name": "Mathna",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "6:38",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 332,
+   "name": "Mattanja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:193",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי מתניה"
+   ]
+  },
+  {
+   "id": 333,
+   "name": "Matthia b. Charasch",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "32:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי מתיא בן חרש"
+   ]
+  },
+  {
+   "id": 334,
+   "name": "Meascha, der Enkel Josua b. Levi’s",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:195",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 335,
+   "name": "Meir",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "58:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי מאיר"
+   ]
+  },
+  {
+   "id": 336,
+   "name": "Menachem aus Gallaja",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "134:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי מנחם איש גליא"
+   ]
+  },
+  {
+   "id": 337,
+   "name": "Menachem b. Abin",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:80",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 338,
+   "name": "Menachem b. Jakob",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:82",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי מנחם בן יעקב"
+   ]
+  },
+  {
+   "id": 339,
+   "name": "Menachem b. Jose",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "94:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי מנחם בן יוסי"
+   ]
+  },
+  {
+   "id": 340,
+   "name": "Menachem, Schwiegersohn Eleazar b. Abina’s",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:195",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 341,
+   "name": "Menachema",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:197",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי מנחמא"
+   ]
+  },
+  {
+   "id": 342,
+   "name": "Menachema b. Zeïra",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:84",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 343,
+   "name": "Nachman",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:199",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי נחמן"
+   ]
+  },
+  {
+   "id": 344,
+   "name": "Nachman b. Chanin",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:86",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 345,
+   "name": "Nachman b. Isak",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "10:2",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 346,
+   "name": "Nachman b. Jakob",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "6:35",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": [
+    "רב נחמן בר יעקב"
+   ]
+  },
+  {
+   "id": 347,
+   "name": "Nachman b. Kohen",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:203",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 348,
+   "name": "Nachman, der Sohn Samuel b. Nachmans",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:205",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 349,
+   "name": "Nachum aus Gimzô",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "11:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 350,
+   "name": "Nachum b. Simai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:198",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי נחום",
+    "רבי נחום בן סימאי"
+   ]
+  },
+  {
+   "id": 351,
+   "name": "Nathan",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "98:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 352,
+   "name": "Nathan",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:88",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 353,
+   "name": "Nechemja",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "62:1",
+     "volume": "Ag. d. Tann. II"
+    },
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "62:4",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 354,
+   "name": "Nechunja b. Hakkana",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "10:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 355,
+   "name": "Nehorai",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "78:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 356,
+   "name": "Nissim",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:90",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 357,
+   "name": "Paltija aus Nawe",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:200",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 358,
+   "name": "Papa",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "10:14",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": [
+    "רב פפא"
+   ]
+  },
+  {
+   "id": 359,
+   "name": "Pedath",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:202",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי פדת"
+   ]
+  },
+  {
+   "id": 360,
+   "name": "Perachja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:92",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 361,
+   "name": "Philo",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:94",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 362,
+   "name": "Pinchas b. Chama",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "50:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 363,
+   "name": "Pinchas b. Idi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:96",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 364,
+   "name": "Pinchas b. Jair",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "104:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי פינחס בן יאיר"
+   ]
+  },
+  {
+   "id": 365,
+   "name": "Rab",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "4:1",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 366,
+   "name": "Raba",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "9:1",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": [
+    "רבא"
+   ]
+  },
+  {
+   "id": 367,
+   "name": "Rabba b. Nachmani",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "8:2",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": [
+    "רבה בר נחמני"
+   ]
+  },
+  {
+   "id": 368,
+   "name": "Rabba bar bar Chana",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "7:3",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 369,
+   "name": "Reuben",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "41:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי ראובן"
+   ]
+  },
+  {
+   "id": 370,
+   "name": "Reuben b. Aristobulos",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "79:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "ראובן בן אריסטובולוס"
+   ]
+  },
+  {
+   "id": 371,
+   "name": "Sabbathai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:204",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שבתאי"
+   ]
+  },
+  {
+   "id": 372,
+   "name": "Samuel b. Abba",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:207",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שמואל בר אבא"
+   ]
+  },
+  {
+   "id": 373,
+   "name": "Samuel b. Abdimi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:207",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 374,
+   "name": "Samuel b. Ammi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:209",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שמואל בר אמי"
+   ]
+  },
+  {
+   "id": 375,
+   "name": "Samuel b. Gedalja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:98",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 376,
+   "name": "Samuel b. Jizchak",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "38:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שמואל בן יצחק"
+   ]
+  },
+  {
+   "id": 377,
+   "name": "Samuel b. Kahana",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:210",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שמואל בר כהנא"
+   ]
+  },
+  {
+   "id": 378,
+   "name": "Samuel b. Martha",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:212",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 379,
+   "name": "Samuel b. Nachman",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "15:1",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 380,
+   "name": "Samuel b. Nachum",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:216",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שמואל בר נחום"
+   ]
+  },
+  {
+   "id": 381,
+   "name": "Samuel b. Schelath",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:214",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 382,
+   "name": "Samuel b. Simon",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:100",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 383,
+   "name": "Samuel b. Tanchum",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:212",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שמואל בר תנחום"
+   ]
+  },
+  {
+   "id": 384,
+   "name": "Samuel b. Zeïra",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:214",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שמואל בן זעירא"
+   ]
+  },
+  {
+   "id": 385,
+   "name": "Samuel der Kappadokier",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:220",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שמואל קפודקייא"
+   ]
+  },
+  {
+   "id": 386,
+   "name": "Samuel der Kleine",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "29:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 387,
+   "name": "Samuel, der Sohn Jose b. Abins",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:218",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 388,
+   "name": "Schela aus Kefar Tamartha",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:218",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שילא איש כפר תמרתא"
+   ]
+  },
+  {
+   "id": 389,
+   "name": "Schela aus Nawe",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:222",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שילא דנווה"
+   ]
+  },
+  {
+   "id": 390,
+   "name": "Schelemja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:102",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 391,
+   "name": "Schemaja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:104",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שמעיה"
+   ]
+  },
+  {
+   "id": 392,
+   "name": "Schescheth",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "6:33",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": [
+    "רב ששת"
+   ]
+  },
+  {
+   "id": 393,
+   "name": "Simai",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "111:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי סימאי"
+   ]
+  },
+  {
+   "id": 394,
+   "name": "Simlai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "16:1",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": [
+    "רבי שמלאי"
+   ]
+  },
+  {
+   "id": 395,
+   "name": "Simon",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "30:1",
+     "volume": "Ag. d. pal. Am. II"
+    }
+   ],
+   "hebrew": [
+    "רבי שמעון"
+   ]
+  },
+  {
+   "id": 396,
+   "name": "Simon aus Kitron",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "135:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 397,
+   "name": "Simon aus Schikmona",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "48:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 398,
+   "name": "Simon aus Sidon",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:106",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 399,
+   "name": "Simon aus Teman",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "47:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי שמעון התימני"
+   ]
+  },
+  {
+   "id": 400,
+   "name": "Simon b. Abba",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "27:26",
+     "volume": "Ag. d. pal. Am. II"
+    }
+   ],
+   "hebrew": [
+    "רבי שמעון בר אבא"
+   ]
+  },
+  {
+   "id": 401,
+   "name": "Simon b. Absalom",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:108",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 402,
+   "name": "Simon b. Azzai",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "39:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "שמעון בן עזאי"
+   ]
+  },
+  {
+   "id": 403,
+   "name": "Simon b. Chalaftha",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "108:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 404,
+   "name": "Simon b. Eleazar",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "97:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי שמעון בן אלעזר"
+   ]
+  },
+  {
+   "id": 405,
+   "name": "Simon b. Gamliel II",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "67:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 406,
+   "name": "Simon b. Ismael",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:110",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 407,
+   "name": "Simon b. Jannai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:220",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שמעון בן ינאי"
+   ]
+  },
+  {
+   "id": 408,
+   "name": "Simon b. Jehozadak",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "8:1",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 409,
+   "name": "Simon b. Jehuda aus Kefar Ikos",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "85:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 410,
+   "name": "Simon b. Jochai",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "59:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": [
+    "רבי שמעון בן יוחי"
+   ]
+  },
+  {
+   "id": 411,
+   "name": "Simon b. Jose b. Lakonia",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "101:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 412,
+   "name": "Simon b. Lakisch",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "12:1",
+     "volume": "Ag. d. pal. Am. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 413,
+   "name": "Simon b. Menaßja",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "102:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 414,
+   "name": "Simon b. Schakkafa",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:112",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שמעון בן שקפא"
+   ]
+  },
+  {
+   "id": 415,
+   "name": "Simon b. Tarphon",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "50:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 416,
+   "name": "Simon b. Zebid (Zabdai.)",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:222",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי שמעון בן זביד"
+   ]
+  },
+  {
+   "id": 417,
+   "name": "Simon ben Zôma",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "40:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "שמעון בן זומא"
+   ]
+  },
+  {
+   "id": 418,
+   "name": "Symmachos b. Josef",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "88:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 419,
+   "name": "Tabjomi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:224",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי טביומי"
+   ]
+  },
+  {
+   "id": 420,
+   "name": "Tachlifa aus Caesarea",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:226",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי תחליפא קיסרייא"
+   ]
+  },
+  {
+   "id": 421,
+   "name": "Tachlifa b. b. Chana",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:114",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 422,
+   "name": "Tachlifa, der Schwiegervater Abahus",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:224",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 423,
+   "name": "Tanchum aus Edrei",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:226",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 424,
+   "name": "Tanchum b. Chanilai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:228",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי תנחום בר חנילאי"
+   ]
+  },
+  {
+   "id": 425,
+   "name": "Tanchum b. Chija",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:238",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי תנחום בר חייא"
+   ]
+  },
+  {
+   "id": 426,
+   "name": "Tanchum b. Jirmeja",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:228",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 427,
+   "name": "Tanchum b. Judan",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:230",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי תנחום בר יודן"
+   ]
+  },
+  {
+   "id": 428,
+   "name": "Tanchuma",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "56:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי תנחומא"
+   ]
+  },
+  {
+   "id": 429,
+   "name": "Tarphon",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "25:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי טרפון"
+   ]
+  },
+  {
+   "id": 430,
+   "name": "Theodosius (Theudas?) aus Rom",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "136:1",
+     "volume": "Ag. d. Tann. II"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 431,
+   "name": "Tobija b. Jizchak",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "59:116",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי טוביה"
+   ]
+  },
+  {
+   "id": 432,
+   "name": "Ulla",
+   "type": "b",
+   "chapters": [
+    {
+     "work": "Agada der babylonischen Amoräer",
+     "ref": "7:11",
+     "volume": "Ag. d. bab. Am."
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 433,
+   "name": "Von Huna tradirte Aussprüche Josephs",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "48:35",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 434,
+   "name": "Zabdai b. Levi",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:246",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "זבדי בן לוי"
+   ]
+  },
+  {
+   "id": 435,
+   "name": "Zacharia, der Schwiegersohn Levi’s",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:232",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 436,
+   "name": "Zadok",
+   "type": "T",
+   "chapters": [
+    {
+     "work": "Agada der Tannaiten",
+     "ref": "7:1",
+     "volume": "Ag. d. Tann. I"
+    }
+   ],
+   "hebrew": [
+    "רבי צדוק"
+   ]
+  },
+  {
+   "id": 437,
+   "name": "Zakkai",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:250",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי זכאי"
+   ]
+  },
+  {
+   "id": 438,
+   "name": "Zakkai aus Kabul,",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:252",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי זכאי דמן כבול"
+   ]
+  },
+  {
+   "id": 439,
+   "name": "Zakkai aus Scheab",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:234",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 440,
+   "name": "Zebida",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:236",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי זבידא"
+   ]
+  },
+  {
+   "id": 441,
+   "name": "Zerika",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "58:239",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  },
+  {
+   "id": 442,
+   "name": "Zeïra",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "37:1",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": [
+    "רבי זעירא"
+   ]
+  },
+  {
+   "id": 443,
+   "name": "Zeïri",
+   "type": "p",
+   "chapters": [
+    {
+     "work": "Agada der palästinensischen Amoräer",
+     "ref": "57:254",
+     "volume": "Ag. d. pal. Am. III"
+    }
+   ],
+   "hebrew": []
+  }
+ ]
+}
