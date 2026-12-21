@@ -4,7 +4,7 @@
 
 [English](README.md)
 
-Version 1.0.0 (2026-12-14). Volltext-Transkriptionen der Hauptwerke **Wilhelm Bachers** (1850–1913) zur rabbinischen
+Version 1.0.1 (2026-12-21). Volltext-Transkriptionen der Hauptwerke **Wilhelm Bachers** (1850–1913) zur rabbinischen
 Agada und ihren Tradenten, angefertigt aus öffentlichen Digitalisaten auf archive.org und aufbereitet für die
 Offline-Bibliothek [Safran](https://github.com/mitkin89/Safran):
 

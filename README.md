@@ -4,7 +4,7 @@
 
 [Deutsch](README.de.md)
 
-Version 1.0.0 (2026-12-14). Full-text transcriptions of the major works of **Wilhelm Bacher** (1850–1913) on rabbinic
+Version 1.0.1 (2026-12-21). Full-text transcriptions of the major works of **Wilhelm Bacher** (1850–1913) on rabbinic
 aggadah and its transmitters, made from public scans on archive.org and prepared for the offline library
 [Safran](https://github.com/mitkin89/Safran):
 

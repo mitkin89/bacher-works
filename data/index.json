@@ -1,5 +1,5 @@
 {
- "version": "1.0.0",
+ "version": "1.0.1",
  "works": [
   {
    "id": "agada-der-tannaiten",
@@ -30,7 +30,7 @@
    "passages": 4267,
    "footnotes": 11115,
    "inlineReferences": 19807,
-   "citationRows": 24663,
+   "citationRows": 24662,
    "files": {
     "json": "data/texts/agada-der-palaestinensischen-amoraeer.json",
     "text": "data/texts/agada-der-palaestinensischen-amoraeer.txt",

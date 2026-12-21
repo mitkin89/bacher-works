@@ -1,14 +1,14 @@
 {
  "dataset": "Wilhelm Bacher – Transkriptionen aus Safran",
- "version": "1.0.0",
- "date": "2026-12-14",
- "safranCommit": "9925e204fd3153766775994f8a90207f5851c61e",
+ "version": "1.0.1",
+ "date": "2026-12-21",
+ "safranCommit": "f3ee88d6c2acc2d022767c19c47c6cfbcbb03d23",
  "inputs": {
-  "bundled/manifest.json": "68b87a2788298716182c5ee4da0cee1086ac282f2e9047f6fd71c26a080fd9ba",
+  "bundled/manifest.json": "594b6070ac8bcb01bd482bd7ecc0bdb1c2b30328311b8a86519cdf42ddf48d31",
   "bundled/own/Agada der Tannaiten/de/Wilhelm Bacher, Die Agada der Tannaiten, Bände I–II (Straßburg 1903 und 1890) – Transkription mit Claude.json": "665d25e25642660034e155ed6c4e2dab96ffa0d727ea31ba4fd1d40566060f21",
-  "bundled/links/Agada der Tannaiten.tsv": "2e72fc658e9fd70198798bc1bfe529dd99c672313418f7c37e4377b6761c0b61",
+  "bundled/links/Agada der Tannaiten.tsv": "ce1be36577cc49cf78abc5656af68423076b4e76a983a87d1d4c583a1019aecb",
   "bundled/own/Agada der palästinensischen Amoräer/de/Wilhelm Bacher, Die Agada der palästinensischen Amoräer, Bände I–III (Straßburg 1892–1899) – Transkription mit Claude.json": "85662b7ab3468ea6fcead90cf0211bac709a3688429a9f4a995e1e48512feaa8",
-  "bundled/links/Agada der palästinensischen Amoräer.tsv": "7782df69cabb36d566d91ce630510340239408ac47454a36396140e843f6fe42",
+  "bundled/links/Agada der palästinensischen Amoräer.tsv": "af91f3f2ca607f57d1ce2750e19044fed567aebcda1b66d4cfdd109d5e6556a7",
   "bundled/own/Agada der babylonischen Amoräer/de/Wilhelm Bacher, Die Agada der babylonischen Amoräer (Straßburg 1878, mit den Ergänzungen von 1913) – Transkription mit Claude.json": "bcb2c2f122a8d5a90902e692f1e5952f24a357e847d81694215043b7ac1be7c9",
   "bundled/links/Agada der babylonischen Amoräer.tsv": "e1b841874d10a4898ecf2bab47b785df42ca596da73159950fb5219d62348128",
   "bundled/own/Agada der Gelehrten/de/Wilhelm Bacher, Rabbanan. Die Gelehrten der Tradition – Die Agada der Gelehrten (Straßburg 1914) – Transkription mit Claude.json": "8c6799a7b58756c960c19e50c30fe36c7f556830d7be84562eee52aed9541f05",
@@ -28,10 +28,10 @@
  "files": {
   "data/texts/agada-der-tannaiten.json": "f02d78ba81af250fdee86282ba14afb879ce431711fb270f1df164afb136540d",
   "data/texts/agada-der-tannaiten.txt": "1a97e0dcc83988019eae565d814cbac3f3f389302550c11ac1a90c7b6d29956d",
-  "data/citations/agada-der-tannaiten.tsv": "0146208fbcee7e53309855d98a1c6b8a8486cb9a46bbc1115178274e49f124d0",
+  "data/citations/agada-der-tannaiten.tsv": "238e3bcfd9660d53efd23ec612cd8f29519e756488eebfefb0a374b6c2e81954",
   "data/texts/agada-der-palaestinensischen-amoraeer.json": "ccb91873ef5f053ba69d95184bcbbfaf9aca893aebe7f39c9baa7163b3dd6ca0",
   "data/texts/agada-der-palaestinensischen-amoraeer.txt": "8cf2cb30ccfca67f297760f2a16917666409fef08dda2c06ed99bf4cca6db08d",
-  "data/citations/agada-der-palaestinensischen-amoraeer.tsv": "5871659d2f368af3a9050c6923472a688991b4894f80587f1b8305147711abf9",
+  "data/citations/agada-der-palaestinensischen-amoraeer.tsv": "31afb7beb31d86ecc633bc317719773282abc8d06053ba91a828bf38eb8860fd",
   "data/texts/agada-der-babylonischen-amoraeer.json": "dbd42af8afc16726c2dc9028be11c40dc48e0891f9c43b3de72b9705d74836d0",
   "data/texts/agada-der-babylonischen-amoraeer.txt": "5a1d9e4653a43c68dd712e55fc8dd06bcec3f1eec3d0f60ccf7be3e1d514089e",
   "data/citations/agada-der-babylonischen-amoraeer.tsv": "2b8bb7eebac2d972d89cee08a2f5bd9b1ead5c944fa70cc8a852c42c6beef737",
@@ -60,11 +60,11 @@
   "scripts/export-dataset.cjs": "ffee10e1c49b96dd71e214d76efc47f097246df5548c6d3313f92a889245eed4",
   "scripts/install.py": "dfcd03c4e5c0dc191ae27bc9db0aaaacb0368e78f64a98ae4907b7c694b3970e",
   "scripts/regindex.py": "855a97744b475b5e336b3a543a37609e7a64b195962d1dfa6a655889aa9c3580",
-  "scripts/register.py": "e606b2bb6b2f020664517cc8d10a95ed994e9d19cefea60a7b3a2aa66328bf3a",
+  "scripts/register.py": "6c3acee4bc081f4cf11fda71fe478db69ce91510c9fe6fa50c33c703dec9d321",
   "scripts/regtext.py": "6a6831fd4e6010cc30d01c1008fc43677cd4398a89086c4645ca4f2f20be7c2e",
   "scripts/termdict.py": "a59f393d9f4738a65443d50ca17ad0d1d0298d5b1fe501395ca1f3e46f1db41e",
   "scripts/termlinks.py": "af48d12f4a1010f2a99178b78559eb84410cadaec243b1ee9b7f8df05fc52d60",
   "scripts/validate.cjs": "4bb9e383009cd62331be902b5f475898a021f4e6dc45f52e9ab24dda04991be3",
-  "data/index.json": "387b3f0f83cf814bf5ccc35ed46adcfed2a71aeb648e785352fa8478a2a6181b"
+  "data/index.json": "e1c0b45467ed4b2003f48e69abafa77c91a5c50e8e5c7a52e62f3d1dca52fbfb"
  }
 }

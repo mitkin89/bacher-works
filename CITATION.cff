@@ -5,8 +5,8 @@ title: "Wilhelm Bacher – digital transcriptions of the Agada works, the Exeget
 authors:
   - family-names: Itkin
     given-names: Igor Mendel
-version: "1.0.0"
-date-released: "2026-12-14"
+version: "1.0.1"
+date-released: "2026-12-21"
 license: CC-BY-4.0
 repository-code: "https://github.com/mitkin89/bacher-works"
 keywords: [Wilhelm Bacher, Aggadah, Agada, Tannaim, Amoraim, rabbinic literature, exegetical terminology, transcription, German]
